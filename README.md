@@ -1,6 +1,6 @@
 # 🎓 Rafiki Foundation Scholarship Program
 
-[![Live Site](https://img.shields.io/badge/🌐_Visit_Live_Site-1d4ed8?style=for-the-badge)](https://YOUR-SUBDOMAIN.infinityfreeapp.com)
+[![Live Site](https://img.shields.io/badge/🌐_Visit_Live_Site-1d4ed8?style=for-the-badge)](https://rafiki.42web.io/index.php)
 
 A web-based scholarship management system for the Rafiki Foundation.
 Applicants can register, apply online, upload documents and track their
